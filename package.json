@@ -1,6 +1,6 @@
 {
-	"name": "strip-ansi",
-	"version": "7.2.0",
+	"name": "@dimmkan/strip-ansi-clean",
+	"version": "7.2.0-clean.1",
 	"description": "Strip ANSI escape codes from a string",
 	"license": "MIT",
 	"repository": "chalk/strip-ansi",
@@ -49,7 +49,7 @@
 		"text"
 	],
 	"dependencies": {
-		"ansi-regex": "^6.2.2"
+		"ansi-regex": "6.2.2"
 	},
 	"devDependencies": {
 		"ava": "^6.4.1",
